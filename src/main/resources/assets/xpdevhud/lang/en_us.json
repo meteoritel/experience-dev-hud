@@ -1,0 +1,31 @@
+{
+  "modmenu.nameTranslation.xpdevhud": "XpDev HUD",
+
+  "hud.xpdevhud.label.level": "Level: ",
+  "hud.xpdevhud.label.raw_xp": "Raw XP: ",
+  "hud.xpdevhud.label.to_next": "To next: ",
+  "hud.xpdevhud.label.progress": "Progress: ",
+  "hud.xpdevhud.label.main_hand": "Mainhand: ",
+  "hud.xpdevhud.label.off_hand": "Offhand: ",
+  "hud.xpdevhud.mending.full_durability": "Full durability",
+  "hud.xpdevhud.mending.need_xp": "Need %s",
+  "hud.xpdevhud.mending.lack_xp": "Short %s",
+
+  "tracker.xpdevhud.source.orb": "Xp orb",
+  "tracker.xpdevhud.source.command": "Command",
+  "tracker.xpdevhud.source.other": "Other",
+  "tracker.xpdevhud.source.command.labeled": "Command (%s)",
+  "tracker.xpdevhud.source.other.labeled": "Other (%s)",
+
+  "commands.xpdevhud.set.success": "[XpDev] Set level to %s.",
+  "commands.xpdevhud.add.success": "[XpDev] Added %s level(s).",
+  "commands.xpdevhud.add_raw.success": "[XpDev] Added %s XP points.",
+  "commands.xpdevhud.reset.success": "[XpDev] XP reset to 0.",
+  "commands.xpdevhud.hud.show": "[XpDev] HUD shown.",
+  "commands.xpdevhud.hud.hide": "[XpDev] HUD hidden.",
+  "commands.xpdevhud.log.header": "[XpDev] Last %s XP event(s):",
+  "commands.xpdevhud.log.entry": "  %s  %s pt  (%s)",
+  "commands.xpdevhud.log.empty": "[XpDev] No XP events recorded.",
+
+  "xpdevhud.event.source.command": "Command"
+}

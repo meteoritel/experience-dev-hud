@@ -1,0 +1,31 @@
+{
+  "modmenu.nameTranslation.xpdevhud": "XpDev HUD",
+
+  "hud.xpdevhud.label.level": "等级：",
+  "hud.xpdevhud.label.raw_xp": "原始XP：",
+  "hud.xpdevhud.label.to_next": "升级还差：",
+  "hud.xpdevhud.label.progress": "等级进度：",
+  "hud.xpdevhud.label.main_hand": "主手：",
+  "hud.xpdevhud.label.off_hand": "副手：",
+  "hud.xpdevhud.mending.full_durability": "已满耐久",
+  "hud.xpdevhud.mending.need_xp": "需要 %s",
+  "hud.xpdevhud.mending.lack_xp": "还差 %s",
+
+  "tracker.xpdevhud.source.orb": "经验球",
+  "tracker.xpdevhud.source.command": "指令",
+  "tracker.xpdevhud.source.other": "其他",
+  "tracker.xpdevhud.source.command.labeled": "指令 (%s)",
+  "tracker.xpdevhud.source.other.labeled": "其他 (%s)",
+
+  "commands.xpdevhud.set.success": "[XpDev] 已将等级设为 %s。",
+  "commands.xpdevhud.add.success": "[XpDev] 已增加 %s 级。",
+  "commands.xpdevhud.add_raw.success": "[XpDev] 已增加 %s 点原始经验。",
+  "commands.xpdevhud.reset.success": "[XpDev] 经验值已归零。",
+  "commands.xpdevhud.hud.show": "[XpDev] HUD 已显示。",
+  "commands.xpdevhud.hud.hide": "[XpDev] HUD 已隐藏。",
+  "commands.xpdevhud.log.header": "[XpDev] 最近 %s 条经验记录：",
+  "commands.xpdevhud.log.entry": "  %s  %s pt  （%s）",
+  "commands.xpdevhud.log.empty": "[XpDev] 暂无经验事件记录。",
+
+  "xpdevhud.event.source.command": "指令"
+}
